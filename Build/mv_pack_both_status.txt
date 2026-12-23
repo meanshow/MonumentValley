@@ -1,0 +1,6 @@
+START 2026-12-16 23:31:31
+BUILD Lvl_01
+Lvl_01 Succeeded 33.1s 103.4MB D:/unity_study/Build/MV_Lvl01/MonumentValley.exe
+BUILD Lvl_02
+Lvl_02 Succeeded 4.7s 101.1MB D:/unity_study/Build/MV_Lvl02/MonumentValley.exe
+DONE 2026-12-16 23:32:10
